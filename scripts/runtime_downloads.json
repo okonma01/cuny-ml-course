@@ -1,0 +1,32 @@
+[
+  {
+    "file": ".tools/downloads/jdk8.tar.gz",
+    "url": "https://cdn.azul.com/zulu/bin/zulu8.98.0.107-ca-jdk8.0.512-macosx_aarch64.tar.gz",
+    "sha256": "f26e2a91062542cf22ef2171b2556e1c3f42cf87cf174258b3df7840365892aa"
+  },
+  {
+    "file": ".tools/downloads/mason-v20.tar.gz",
+    "url": "https://codeload.github.com/eclab/mason/tar.gz/refs/tags/v20",
+    "sha256": "3f22466d9bc6eefcd0db713e205714d35c4e233369e3ad23f1dad801e0b9063e"
+  },
+  {
+    "file": ".tools/downloads/json-20180813.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/json/json/20180813/json-20180813.jar",
+    "sha256": "518080049ba83181914419d11a25d9bc9833a2d729b6a6e7469fa52851356da8"
+  },
+  {
+    "file": ".tools/downloads/webgraph-3.6.1.jar",
+    "url": "https://repo.maven.apache.org/maven2/it/unimi/dsi/webgraph/3.6.1/webgraph-3.6.1.jar",
+    "sha256": "648223a16a56beb41baaefd50e86f6a4890f07e147672af0027d6baa70c40723"
+  },
+  {
+    "file": ".tools/downloads/fastutil-8.2.3.jar",
+    "url": "https://repo.maven.apache.org/maven2/it/unimi/dsi/fastutil/8.2.3/fastutil-8.2.3.jar",
+    "sha256": "13195d70b40023c75c782e11682fa15beab4430286cdf0d7c616cf02ad2606fe"
+  },
+  {
+    "file": ".tools/downloads/dsiutils-2.5.4.jar",
+    "url": "https://repo.maven.apache.org/maven2/it/unimi/dsi/dsiutils/2.5.4/dsiutils-2.5.4.jar",
+    "sha256": "f51c098cbe2f22c5cfcc054ef21bf5eba2b9f3a88a36a3a54f92b76a6e56bfbd"
+  }
+]

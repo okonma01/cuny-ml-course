@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+/.venv/
+/.sim-venv/
+/.cache/
+/.tools/
+/vendor/AMLSim/
+/data/
+/output/
